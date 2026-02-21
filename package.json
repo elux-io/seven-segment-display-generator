@@ -1,0 +1,16 @@
+{
+  "name": "seven-segment-display-generator",
+  "version": "1.0.0",
+  "description": "Seven-Segment Display Generator",
+  "scripts": {
+    "build": "ncc build src/index.js -o dist -m"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^3.0.0",
+    "colorjs.io": "^0.6.1"
+  },
+  "devDependencies": {
+    "ncc": "^0.3.6"
+  }
+}

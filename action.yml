@@ -1,0 +1,32 @@
+name: 'Seven-Segment Display Generator'
+description: 'Generate seven-segment displays'
+
+inputs:
+  text:
+    description: 'The text to display'
+    required: true
+  active-color:
+    description: 'The CSS color of the active segments'
+    default: '#ff2b24'
+  inactive-color:
+    description: 'The CSS color of the inactive segments'
+  height:
+    description: 'The total height of the SVG (in pixels)'
+    default: '100'
+  spacing:
+    description: 'The spacing between the characters'
+    default: '10'
+  slant:
+    description: 'The slant of the characters (in degrees)'
+    default: '3'
+  min-chars:
+    description: 'The minimum amount of characters to display.'
+    default: '2'
+
+outputs:
+  svg:
+    description: 'The SVG of the display'
+
+runs:
+  using: 'node24'
+  main: 'dist/index.js'
